@@ -8,7 +8,9 @@ import xml.etree.ElementTree as ET
 
 FONT = sys.argv[1] if len(sys.argv) > 1 else "/System/Library/Fonts/Supplemental/Impact.ttf"
 TITLES = ["Yuchen Shen", "Contributions", "Languages by Repository", "Languages by Commit",
-          "GitHub Stats", "Commits by Hour", "Selected Projects", "DensiCell", "scDECODE", "BenchPlot"]
+          "GitHub Stats", "Commits by Hour", "Selected Projects", "DensiCell", "scDECODE", "BenchPlot",
+          "Commit Streaks", "Commits per Day", "Most Used Languages", "Recently Used Languages",
+          "Commit Activity"]
 
 
 def outline(label):

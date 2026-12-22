@@ -13,7 +13,7 @@ concurrency: profile-dashboard
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Render dashboard and linked projects
@@ -23,11 +23,30 @@ jobs:
             sleep "$wait_seconds"
           done
           python3 scripts/dashboard.py
+      - uses: actions/cache@v6.1.0
+        with:
+          path: .profile-cache
+          key: public-history-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: public-history-v1-
+      - name: Render commit history and language estimates
+        id: history
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/insights.py || { sleep 20; python3 scripts/insights.py; }
       - name: Save changes to the dashboard
         run: |
           git add -- assets/dashboard*.svg assets/DensiCell*.svg assets/scDECODE*.svg assets/BenchPlot*.svg
+          if [[ "${{ steps.history.outcome }}" == success ]]; then
+            git add -- assets/insights*.svg
+          fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh GitHub profile charts'
           git push
+      - name: Report any incomplete history refresh
+        if: steps.history.outcome == 'failure'
+        run: exit 1
