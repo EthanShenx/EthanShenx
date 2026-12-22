@@ -1,7 +1,6 @@
 """Clickable project rows. The miniatures are illustrations, not research results."""
 from math import cos, sin, tau
 from random import Random
-from activity import PROJECTS
 from palettes import palette
 from typography import CSS, HEADING, BODY, CAPTION, BOLD, label
 
@@ -39,25 +38,26 @@ def thumbnail(name):
     return "".join(out)
 
 
+SHORT = {
+    "DensiCell": "Map cell density in microscopy images.",
+    "scDECODE": "Compare disease responses across species.",
+    "BenchPlot": "Plot benchmarks across multiple metrics in R.",
+}
+
+
 def project_row(name, pushed, dark, mobile):
     bg, edge, ink, dim, _, accent, _ = palette(dark)[1]
-    width, height = (510,120) if mobile else (1040,88)
-    x = 122 if mobile else 143
-    scale = .72 if mobile else .8
+    width, height = (510,81) if mobile else (1040,62)
+    scale = .56
     date = pushed.strftime("%d %b %Y")
-    first, second = PROJECTS[name]
+    description = SHORT[name]
     out = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">
-<title>{name} · {first} {second} Last push {date} UTC</title>
+<title>{name} · {description} Last push {date} UTC</title>
 <style>{CSS}</style>
-<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="13" stroke="{edge}" fill="{bg}"/>
-<g transform="translate({14 if mobile else 16} {(height-76*scale)/2}) scale({scale})">{thumbnail(name)}</g>
-<path d="M-7 7L7 -7M-5 -7H7V5" transform="translate({width-30} {25 if mobile else 44})" stroke="{accent}" stroke-width="2.2" fill="none"/>''']
-    out.append(label(x, 32 if mobile else 37, name, HEADING, ink, BOLD))
-    if mobile:
-        out.append(label(x, 56, first, BODY, ink))
-        out.append(label(x, 78, second, BODY, ink))
-        out.append(label(x, 103, "Last push "+date, CAPTION, dim))
-    else:
-        out.append(label(x, 63, first+" "+second, BODY, ink))
-        out.append(label(width-64, 50, date, CAPTION, dim, anchor="end"))
-    return "\n".join(out+['</svg>'])
+<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="12" stroke="{edge}" fill="{bg}"/>
+<g transform="translate(13 {(height-76*scale)/2}) scale({scale})">{thumbnail(name)}</g>
+<path d="M-6 6L6 -6M-5 -6H6V5" transform="translate({width-27} {27 if mobile else 31})" stroke="{accent}" stroke-width="2.2" fill="none"/>''']
+    out.append(label(102, 33 if mobile else 38, name, 21, ink, BOLD))
+    out.append(label(102 if mobile else 258, 61 if mobile else 37, description, BODY, ink, limit=391 if mobile else None))
+    out.append(label(width-55, 32 if mobile else 37, date, CAPTION, dim, anchor="end"))
+    return "\n".join(out+["</svg>"])

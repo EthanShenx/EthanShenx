@@ -1,10 +1,16 @@
 # Cobalt profile
 
-The checked-in SVGs work immediately. The README uses one responsive picture for the dashboard and a separate link for each project. Light and dark variants follow the browser colour preference. Viewports under 768 pixels use the stacked layout.
+The checked-in SVGs work immediately. The profile highlights the public contribution calendar, one language breakdown and three selected projects. [Full stats](../STATS.md) contains the additional charts. Light and dark variants follow the browser colour preference. Viewports under 768 pixels use the stacked layout.
 
 The [workflow](https://github.com/EthanShenx/EthanShenx/actions/workflows/dashboard.yml) runs at 05:27 UTC daily and can also be started manually. It retries failed refreshes twice. It needs permission to push changed SVGs to the default branch. For a local refresh, run `python3 scripts/dashboard.py` with Python 3.10 or later. No personal token or pip packages are needed. The history renderer runs separately with the built-in GitHub Actions token.
 
-## How to read the figures
+## Profile summary
+
+Each tile in the 3D chart represents one day of the public GitHub contribution calendar. Earlier weeks are on the left. Height increases with the number of contributions, and yellow marks the busiest day or days. The count, active days and longest streak refer to the same period.
+
+The bar shows each language’s share of estimated bytes of source code added across all available public, non-fork history. The count includes languages grouped into Other. Select a project to visit its repository.
+
+## How to read the detailed figures
 
 - [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) supplies the original GitHub icons, rounded total, public repository count, account age, affiliation, contribution curve, languages, GitHub stats and hourly chart. The repository count excludes forks. The two donut charts show percentages among the five languages displayed on each card, rounded independently. Commits by hour uses the original fixed UTC+1 time zone.
 - The [public calendar](https://github.com/users/EthanShenx/contributions) supplies the year total and the activity strip. Each bar is one calendar day, oldest to newest. Yellow indicates the highest daily contribution count in those 30 days. The percentage compares their sum with the previous 30 days and includes the current, potentially incomplete day. The percentage is omitted when the earlier period had zero contributions. An active day has at least one contribution. The longest streak counts consecutive active days inside the displayed year. The peak is the largest single-day contribution count.
@@ -21,4 +27,4 @@ The [workflow](https://github.com/EthanShenx/EthanShenx/actions/workflows/dashbo
 
 ## Customisation
 
-The colours live in scripts/palettes.py. Edit the project descriptions in scripts/activity.py. All five graphics use the same type scale from scripts/typography.py. The SVGs use Helvetica Neue where available and fall back to Arial, Liberation Sans or the system sans serif. Each heading and label is editable text in its renderer. The refresh requires no local font files.
+The colours live in scripts/palettes.py. Edit the project descriptions in scripts/projects.py and the profile layout in scripts/summary.py. All graphics use the same type scale from scripts/typography.py. The SVGs use Helvetica Neue where available and fall back to Arial, Liberation Sans or the system sans serif. Each heading and label is editable text in its renderer. The refresh requires no local font files.

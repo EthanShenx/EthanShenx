@@ -3,6 +3,7 @@ from calendar import month_abbr
 from palettes import palette
 from activity import activity, PROJECTS
 from projects import project_row
+from summary import overview
 from typography import CSS, NAME_SIZE, METRIC, HEADING, BODY, CAPTION, BOLD, label as svg_label
 from math import atan2, cos, sin, tau
 from pathlib import Path
@@ -99,7 +100,7 @@ def ceiling(value):
 def render(d, dark=False, mobile=False):
     width = 510 if mobile else 1040
     top = 718 if mobile else 390
-    height = top + (1134 if mobile else 594)
+    height = top + (1080 if mobile else 540)
     header, panels, languages_ink = palette(dark)
     ground, border, title_ink, caption, grid, trace = header
     bg, edge, ink, dim, rule, accent, bar = panels
@@ -280,9 +281,6 @@ def render(d, dark=False, mobile=False):
         if all(abs(hour - tick) >= 2 for tick in (0, 6, 12, 18, 23)):
             text(73+17.3*hour, 230, f"{hour:02}", 16, accent, 700, "middle")
     add('</g>')
-    text(2, height-6, "Selected projects", HEADING, ink, BOLD)
-    if not mobile:
-        text(width-64, height-7, "Last push (UTC)", CAPTION, dim, 400, "end")
     add('</svg>')
     return "\n".join(out)+"\n"
 
@@ -296,6 +294,9 @@ if __name__ == "__main__":
             svg = render(data, dark, mobile)
             ET.fromstring(svg)
             outputs[filename] = svg
+            hero = overview(data, NAME, USER, dark, mobile)
+            ET.fromstring(hero)
+            outputs[filename.replace("dashboard", "dashboard-summary")] = hero
             for project in PROJECTS:
                 row = project_row(project, data["projects"][project], dark, mobile)
                 ET.fromstring(row)

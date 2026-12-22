@@ -7,11 +7,7 @@ import re
 import sys
 from urllib.request import Request, urlopen
 
-PROJECTS = {
-    "DensiCell": ("Map cell density and spatial variation", "in microscopy images."),
-    "scDECODE": ("Compare how cells respond to disease", "across species."),
-    "BenchPlot": ("Compare methods across multiple", "metrics in one R figure."),
-}
+PROJECTS = ("DensiCell", "scDECODE", "BenchPlot")
 
 
 def public(url, name):
@@ -71,6 +67,6 @@ def activity(user):
             break
     if set(projects) != set(PROJECTS):
         raise ValueError("A selected repository is no longer listed publicly")
-    return dict(year=sum(values), active=sum(v>0 for v in values), best=max(values),
+    return dict(daily=values, year=sum(values), active=sum(v>0 for v in values), best=max(values),
                 streak=longest, recent=values[-30:], previous=sum(values[-60:-30]),
                 asof=dates[-1], projects=projects)

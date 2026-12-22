@@ -4,6 +4,7 @@ from typography import CSS, HEADING, BODY, CAPTION, BOLD, label as svg_label
 from pathlib import Path
 import xml.etree.ElementTree as ET
 from history import history, breakdown
+from summary import languages
 from palettes import palette
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +28,17 @@ def groups(rows):
     if len(rows)<=6:
         return rows
     return rows[:5]+[('Other',sum(n for _,n,b in rows[5:]),sum(b for _,n,b in rows[5:]))]
+
+
+def language_colors(d, dark):
+    inks = palette(dark)[2]
+    # Keep colours consistent between the overall and recent tables.
+    choices = ([inks[0],inks[3],inks[6],inks[2],inks[5],"#BC9BFF","#5EC8A9","#FEB27B","#FF77B0","#A5B496"]
+               if dark else [inks[0],inks[3],inks[6],inks[2],inks[5],"#8255BD","#087761","#AA521F","#BD416F","#576870"])
+    names=list(dict.fromkeys(lang for key in ('total','recent') for lang,_,_ in groups(d[key][2]) if lang!='Other'))
+    col=dict(zip(names,choices))
+    col['Other']=inks[1]
+    return col
 
 
 def render(d, dark, mobile):
@@ -95,12 +107,7 @@ def render(d, dark, mobile):
             rect(0, y+45, 456, 1, grid)
     txt(0, 194 if mobile else 231, f"Non-merge commits in {d['repos']} public repos", CAPTION, muted)
     add('</g>')
-    # Keep colours consistent between the overall and recent tables.
-    choices = ([inks[0],inks[3],inks[6],inks[2],inks[5],"#BC9BFF","#5EC8A9","#FEB27B","#FF77B0","#A5B496"]
-               if dark else [inks[0],inks[3],inks[6],inks[2],inks[5],"#8255BD","#087761","#AA521F","#BD416F","#576870"])
-    names=list(dict.fromkeys(lang for key in ('total','recent') for lang,_,_ in groups(d[key][2]) if lang!='Other'))
-    col=dict(zip(names,choices))
-    col['Other']=inks[1]
+    col = language_colors(d, dark)
     for i,(key,label) in enumerate([('total','Most used languages'),('recent','Recently used languages')]):
         commits,files,data=d[key]
         rows=groups(data)
@@ -141,5 +148,9 @@ if __name__ == '__main__':
             svg=render(data,dark,mobile)
             ET.fromstring(svg)
             outputs[name]=svg
+            rows = data["total"][2]
+            compact = languages(groups(rows), language_colors(data, dark), len(rows), dark, mobile)
+            ET.fromstring(compact)
+            outputs[name.replace("insights", "insights-summary")] = compact
     for name,svg in outputs.items():
         (ROOT/'assets'/name).write_text(svg,encoding='utf-8')
