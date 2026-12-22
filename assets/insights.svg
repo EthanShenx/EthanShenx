@@ -248,15 +248,15 @@
 <path d="M410.7 271.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
 <path d="M410.7 258.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
 <path d="M397.0 273.00l13 5 -13 8 -13 -5z" fill="#3855CD"/>
-<path d="M383.3 275.51l-13 -5v18.49l13 5z" fill="#3882F0"/>
-<path d="M383.3 275.51l13 -8v18.49l-13 8z" fill="#5CB4FF"/>
-<path d="M383.3 262.51l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M383.3 273.18l-13 -5v20.82l13 5z" fill="#3882F0"/>
+<path d="M383.3 273.18l13 -8v20.82l-13 8z" fill="#5CB4FF"/>
+<path d="M383.3 260.18l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
 </g>
 <text x="27" y="261" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">24 Jun 2026</text>
 <text x="483" y="261" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="end">22 Dec 2026</text>
 <g transform="translate(535 23)">
 <text x="0" y="15" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">Past 365 days</text>
-<text x="456" y="15" font-size="16" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="end">172 commits</text>
+<text x="456" y="15" font-size="16" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="end">173 commits</text>
 <text x="0" y="64" font-size="23" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">Commit streaks</text>
 <text x="0" y="93" font-size="18" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">Current</text>
 <text x="211" y="93" font-size="18" fill="#FFFFFF" font-weight="700" letter-spacing="0" text-anchor="end">1 day</text>
@@ -275,13 +275,13 @@
 <text x="24" y="38" font-size="23" fill="#121F4E" font-weight="700" letter-spacing="-0.55" text-anchor="start">Most used languages</text>
 <text x="485" y="37" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">All time</text>
 <text x="24" y="68" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">13 languages  ·  8.29 MB added</text>
-<text x="24" y="91" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="start">Estimated from 1,624 file edits across 479 commits</text>
-<rect x="24.000" y="107" width="162.718" height="10" rx="0" fill="#173BC8" stroke="none"/>
-<rect x="186.718" y="107" width="111.968" height="10" rx="0" fill="#4989E5" stroke="none"/>
-<rect x="298.686" y="107" width="48.423" height="10" rx="0" fill="#849119" stroke="none"/>
-<rect x="347.109" y="107" width="32.442" height="10" rx="0" fill="#0F193D" stroke="none"/>
-<rect x="379.551" y="107" width="25.475" height="10" rx="0" fill="#405787" stroke="none"/>
-<rect x="405.026" y="107" width="79.974" height="10" rx="0" fill="#818BAB" stroke="none"/>
+<text x="24" y="91" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="start">Estimated from 1,629 file edits across 480 commits</text>
+<rect x="24.000" y="107" width="162.579" height="10" rx="0" fill="#173BC8" stroke="none"/>
+<rect x="186.579" y="107" width="112.267" height="10" rx="0" fill="#4989E5" stroke="none"/>
+<rect x="298.846" y="107" width="48.382" height="10" rx="0" fill="#849119" stroke="none"/>
+<rect x="347.228" y="107" width="32.414" height="10" rx="0" fill="#0F193D" stroke="none"/>
+<rect x="379.642" y="107" width="25.453" height="10" rx="0" fill="#405787" stroke="none"/>
+<rect x="405.095" y="107" width="79.905" height="10" rx="0" fill="#818BAB" stroke="none"/>
 <text x="24" y="144" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="start">Language</text>
 <text x="281" y="144" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">Lines</text>
 <text x="395" y="144" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">Size</text>
@@ -293,9 +293,9 @@
 <text x="485" y="173" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">35.3%</text>
 <circle cx="30" cy="197" r="5" fill="#4989E5"/>
 <text x="44" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">Python</text>
-<text x="281" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">40,529</text>
-<text x="395" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">2.01 MB</text>
-<text x="485" y="203" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">24.3%</text>
+<text x="281" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">40,663</text>
+<text x="395" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">2.02 MB</text>
+<text x="485" y="203" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">24.4%</text>
 <circle cx="30" cy="227" r="5" fill="#849119"/>
 <text x="44" y="233" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">R Markdown</text>
 <text x="281" y="233" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">14,340</text>
@@ -321,33 +321,33 @@
 <rect x="1.000" y="1" width="508.000" height="347" rx="13" fill="#F6F8FF" stroke="#CFD8F5"/>
 <text x="24" y="38" font-size="23" fill="#121F4E" font-weight="700" letter-spacing="-0.55" text-anchor="start">Recently used languages</text>
 <text x="485" y="37" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">30 days</text>
-<text x="24" y="68" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">10 languages  ·  1.86 MB added</text>
-<text x="24" y="91" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="start">Estimated from 526 file edits across 79 commits</text>
-<rect x="24.000" y="107" width="248.278" height="10" rx="0" fill="#4989E5" stroke="none"/>
-<rect x="272.278" y="107" width="126.649" height="10" rx="0" fill="#173BC8" stroke="none"/>
-<rect x="398.927" y="107" width="47.356" height="10" rx="0" fill="#849119" stroke="none"/>
-<rect x="446.283" y="107" width="9.547" height="10" rx="0" fill="#8255BD" stroke="none"/>
-<rect x="455.830" y="107" width="7.601" height="10" rx="0" fill="#087761" stroke="none"/>
-<rect x="463.430" y="107" width="21.570" height="10" rx="0" fill="#818BAB" stroke="none"/>
+<text x="24" y="68" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">10 languages  ·  1.87 MB added</text>
+<text x="24" y="91" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="start">Estimated from 531 file edits across 80 commits</text>
+<rect x="24.000" y="107" width="249.090" height="10" rx="0" fill="#4989E5" stroke="none"/>
+<rect x="273.090" y="107" width="126.165" height="10" rx="0" fill="#173BC8" stroke="none"/>
+<rect x="399.255" y="107" width="47.175" height="10" rx="0" fill="#849119" stroke="none"/>
+<rect x="446.431" y="107" width="9.511" height="10" rx="0" fill="#8255BD" stroke="none"/>
+<rect x="455.941" y="107" width="7.572" height="10" rx="0" fill="#087761" stroke="none"/>
+<rect x="463.513" y="107" width="21.487" height="10" rx="0" fill="#818BAB" stroke="none"/>
 <text x="24" y="144" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="start">Language</text>
 <text x="281" y="144" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">Lines</text>
 <text x="395" y="144" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">Size</text>
 <text x="485" y="144" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">Share</text>
 <circle cx="30" cy="167" r="5" fill="#4989E5"/>
 <text x="44" y="173" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">Python</text>
-<text x="281" y="173" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">18,535</text>
-<text x="395" y="173" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">1.00 MB</text>
-<text x="485" y="173" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">53.9%</text>
+<text x="281" y="173" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">18,669</text>
+<text x="395" y="173" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">1.01 MB</text>
+<text x="485" y="173" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">54.0%</text>
 <circle cx="30" cy="197" r="5" fill="#173BC8"/>
 <text x="44" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">R</text>
 <text x="281" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">8,865</text>
 <text x="395" y="203" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">510.6 KB</text>
-<text x="485" y="203" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">27.5%</text>
+<text x="485" y="203" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">27.4%</text>
 <circle cx="30" cy="227" r="5" fill="#849119"/>
 <text x="44" y="233" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">R Markdown</text>
 <text x="281" y="233" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">2,716</text>
 <text x="395" y="233" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">190.9 KB</text>
-<text x="485" y="233" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">10.3%</text>
+<text x="485" y="233" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">10.2%</text>
 <circle cx="30" cy="257" r="5" fill="#8255BD"/>
 <text x="44" y="263" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">HTML</text>
 <text x="281" y="263" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="end">644</text>

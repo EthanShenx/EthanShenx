@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="146" viewBox="0 0 1040 146" role="img">
+<title>Languages by share of code added</title><desc>R 35.3%, Python 24.4%, R Markdown 10.5%, TeX 7.0%, Jupyter Notebook 5.5%, Other 17.3%</desc><style>text {
+  font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+  font-variant-numeric: tabular-nums;
+}</style>
+<rect x="1" y="1" width="1038" height="99" rx="13" fill="#141B32" stroke="#2D3B61"/>
+<text x="23" y="32" font-size="23" fill="#EEF3FF" font-weight="700" letter-spacing="-0.55" text-anchor="start">13 languages</text>
+<text x="1017" y="31" font-size="16" fill="#B1BDD9" font-weight="400" letter-spacing="0" text-anchor="end">Code added · All time</text>
+<rect x="23.000" y="46" width="350.549" height="10" fill="#557BF9"/>
+<rect x="373.549" y="46" width="242.069" height="10" fill="#7EC8F7"/>
+<rect x="615.618" y="46" width="104.320" height="10" fill="#D6E45E"/>
+<rect x="719.938" y="46" width="69.891" height="10" fill="#E3ECFF"/>
+<rect x="789.829" y="46" width="54.881" height="10" fill="#5668AC"/>
+<rect x="844.709" y="46" width="172.291" height="10" fill="#9199B5"/>
+<circle cx="28.0" cy="77" r="5" fill="#557BF9"/>
+<text x="39.0" y="83" font-size="18" fill="#EEF3FF">R<tspan dx="6" font-weight="700">35.3%</tspan></text>
+<circle cx="144.6" cy="77" r="5" fill="#7EC8F7"/>
+<text x="155.6" y="83" font-size="18" fill="#EEF3FF">Python<tspan dx="6" font-weight="700">24.4%</tspan></text>
+<circle cx="306.2" cy="77" r="5" fill="#D6E45E"/>
+<text x="317.2" y="83" font-size="18" fill="#EEF3FF">R Markdown<tspan dx="6" font-weight="700">10.5%</tspan></text>
+<circle cx="503.8" cy="77" r="5" fill="#E3ECFF"/>
+<text x="514.8" y="83" font-size="18" fill="#EEF3FF">TeX<tspan dx="6" font-weight="700">7.0%</tspan></text>
+<circle cx="638.4" cy="77" r="5" fill="#5668AC"/>
+<text x="649.4" y="83" font-size="18" fill="#EEF3FF">Jupyter Notebook<tspan dx="6" font-weight="700">5.5%</tspan></text>
+<circle cx="890.0" cy="77" r="5" fill="#9199B5"/>
+<text x="901.0" y="83" font-size="18" fill="#EEF3FF">Other<tspan dx="6" font-weight="700">17.3%</tspan></text>
+<text x="2" y="140" font-size="23" fill="#EEF3FF" font-weight="700" letter-spacing="-0.55" text-anchor="start">Selected projects</text>
+<text x="982" y="140" font-size="16" fill="#B1BDD9" font-weight="400" letter-spacing="0" text-anchor="end">Last push (UTC)</text>
+</svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="1852" viewBox="0 0 510 1852" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="1798" viewBox="0 0 510 1798" role="img" aria-labelledby="title desc">
 <title id="title">Yuchen Shen (@EthanShenx) · GitHub statistics</title>
-<desc id="desc">Calendar through 2026-12-22. 1,516 contributions in the past year, 367 in the last 30 days. 167 active days and a longest streak of 18 days. Language shares among the top five, account statistics and commits per hour in UTC+1. Data from GitHub Profile Summary Cards.</desc>
+<desc id="desc">Calendar through 2026-12-22. 1,517 contributions in the past year, 368 in the last 30 days. 167 active days and a longest streak of 18 days. Language shares among the top five, account statistics and commits per hour in UTC+1. Data from GitHub Profile Summary Cards.</desc>
 <style>text {
   font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
   font-variant-numeric: tabular-nums;
@@ -31,7 +31,7 @@
 <text x="357" y="253" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">On GitHub</text>
 <g transform="translate(28 268)">
 <text x="0" y="39" font-size="23" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">Contributions</text>
-<text x="444" y="38" font-size="16" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="end">1,516 in the last year</text>
+<text x="444" y="38" font-size="16" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="end">1,517 in the last year</text>
 <circle cx="47.00" cy="168.06" r="0.95" fill="#435DB7"/>
 <circle cx="47.00" cy="154.19" r="0.95" fill="#435DB7"/>
 <circle cx="47.00" cy="140.31" r="0.95" fill="#435DB7"/>
@@ -274,8 +274,8 @@
 <rect x="0" y="493.00" width="510" height="225.00" rx="14" fill="#0C2071" stroke="none"/>
 <rect x="0" y="493.00" width="510" height="18.00" rx="0" fill="#0C2071" stroke="none"/>
 <text x="28" y="519" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">Last 30 days</text>
-<text x="28" y="553" font-size="26" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">367</text>
-<text x="127" y="552" font-size="18" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="start">+99%</text>
+<text x="28" y="553" font-size="26" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">368</text>
+<text x="127" y="552" font-size="18" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="start">+100%</text>
 <text x="28" y="578" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">vs. prior 30 days</text>
 <rect x="240" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
 <rect x="248" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
@@ -306,7 +306,7 @@
 <rect x="448" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
 <rect x="456" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
 <rect x="464" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="472" y="562.74" width="5.6" height="16.26" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="472" y="561.72" width="5.6" height="17.28" rx="1" fill="#88AEFF" stroke="none"/>
 <path d="M28 604.00H482" stroke="#435DB7"/>
 <text x="28" y="631" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">Past year</text>
 <text x="28" y="665" font-size="26" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">167</text>
@@ -565,5 +565,4 @@
 <text x="470.90000000000003" y="230" font-size="16" fill="#B1BDD9" font-weight="400" letter-spacing="0" text-anchor="middle">23</text>
 <text x="332.5" y="230" font-size="16" fill="#E1F46E" font-weight="700" letter-spacing="0" text-anchor="middle">15</text>
 </g>
-<text x="2" y="1846" font-size="23" fill="#EEF3FF" font-weight="700" letter-spacing="-0.55" text-anchor="start">Selected projects</text>
 </svg>

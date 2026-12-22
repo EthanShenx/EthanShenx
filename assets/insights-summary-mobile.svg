@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="207" viewBox="0 0 510 207" role="img">
+<title>Languages by share of code added</title><desc>R 35.3%, Python 24.4%, R Markdown 10.5%, TeX 7.0%, Jupyter Notebook 5.5%, Other 17.3%</desc><style>text {
+  font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+  font-variant-numeric: tabular-nums;
+}</style>
+<rect x="1" y="1" width="508" height="160" rx="13" fill="#F6F8FF" stroke="#CFD8F5"/>
+<text x="23" y="32" font-size="23" fill="#121F4E" font-weight="700" letter-spacing="-0.55" text-anchor="start">13 languages</text>
+<text x="487" y="31" font-size="16" fill="#4E5980" font-weight="400" letter-spacing="0" text-anchor="end">Code added · All time</text>
+<rect x="23.000" y="46" width="163.637" height="10" fill="#173BC8"/>
+<rect x="186.637" y="46" width="112.998" height="10" fill="#4989E5"/>
+<rect x="299.635" y="46" width="48.696" height="10" fill="#849119"/>
+<rect x="348.331" y="46" width="32.625" height="10" fill="#0F193D"/>
+<rect x="380.956" y="46" width="25.618" height="10" fill="#405787"/>
+<rect x="406.575" y="46" width="80.425" height="10" fill="#818BAB"/>
+<circle cx="28" cy="76" r="5" fill="#173BC8"/>
+<text x="41" y="82" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">R</text>
+<text x="241" y="82" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">35.3%</text>
+<circle cx="269" cy="76" r="5" fill="#4989E5"/>
+<text x="282" y="82" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">Python</text>
+<text x="482" y="82" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">24.4%</text>
+<circle cx="28" cy="105" r="5" fill="#849119"/>
+<text x="41" y="111" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">R Markdown</text>
+<text x="241" y="111" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">10.5%</text>
+<circle cx="269" cy="105" r="5" fill="#0F193D"/>
+<text x="282" y="111" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">TeX</text>
+<text x="482" y="111" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">7.0%</text>
+<circle cx="28" cy="134" r="5" fill="#405787"/>
+<text x="41" y="140" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start" textLength="148" lengthAdjust="spacingAndGlyphs">Jupyter Notebook</text>
+<text x="241" y="140" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">5.5%</text>
+<circle cx="269" cy="134" r="5" fill="#818BAB"/>
+<text x="282" y="140" font-size="18" fill="#121F4E" font-weight="400" letter-spacing="0" text-anchor="start">Other</text>
+<text x="482" y="140" font-size="18" fill="#121F4E" font-weight="700" letter-spacing="0" text-anchor="end">17.3%</text>
+<text x="2" y="201" font-size="23" fill="#121F4E" font-weight="700" letter-spacing="-0.55" text-anchor="start">Selected projects</text>
+</svg>
