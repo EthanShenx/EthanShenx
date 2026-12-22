@@ -3,17 +3,15 @@ from calendar import month_abbr
 from palettes import palette
 from activity import activity, PROJECTS
 from projects import project_row
-from html import escape
+from typography import CSS, NAME_SIZE, METRIC, HEADING, BODY, CAPTION, BOLD, label as svg_label
 from math import atan2, cos, sin, tau
 from pathlib import Path
 from urllib.request import urlopen
 import re
-import json
 import sys
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-TITLES = json.loads((ROOT / "scripts/impact-titles.json").read_text())
 FEED = "https://github-profile-summary-cards.vercel.app/api/cards/"
 USER, NAME = "EthanShenx", "Yuchen Shen"
 
@@ -100,8 +98,8 @@ def ceiling(value):
 
 def render(d, dark=False, mobile=False):
     width = 510 if mobile else 1040
-    top = 840 if mobile else 466
-    height = top + (1348 if mobile else 716)
+    top = 718 if mobile else 390
+    height = top + (1134 if mobile else 594)
     header, panels, languages_ink = palette(dark)
     ground, border, title_ink, caption, grid, trace = header
     bg, edge, ink, dim, rule, accent, bar = panels
@@ -113,28 +111,18 @@ def render(d, dark=False, mobile=False):
     out = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
 <title id="title">{NAME} (@{USER}) · GitHub statistics</title>
 <desc id="desc">Calendar through {d["asof"].isoformat()}. {d["year"]:,} contributions in the past year, {recent:,} in the last 30 days. {d["active"]} active days and a longest streak of {d["streak"]} days. Language shares among the top five, account statistics and commits per hour in UTC+1. Data from GitHub Profile Summary Cards.</desc>
-<style>text {{font-family:"Helvetica Neue",Arial,"Liberation Sans",sans-serif;font-variant-numeric:tabular-nums}}
+<style>{CSS}
 @media (prefers-reduced-motion: no-preference) {{
   .curve {{animation: draw 1.2s ease-out}}
   @keyframes draw {{from {{stroke-dasharray: 1 1; stroke-dashoffset: 1}} to {{stroke-dasharray: 1 1; stroke-dashoffset: 0}}}}
-  .bars {{transform-origin: 0 241px; animation: rise .75s ease-out}}
+  .bars {{transform-origin: 0 200px; animation: rise .75s ease-out}}
   @keyframes rise {{from {{transform: scaleY(.1)}} to {{transform: scaleY(1)}}}}
 }}
 </style>''']
     add = out.append
 
-    def text(x, y, value, size=19, color=ink, weight=400, anchor="start", limit=None):
-        fit = ""
-        if limit and len(value)*size*.55 > limit:
-            fit = f' textLength="{limit}" lengthAdjust="spacingAndGlyphs"'
-        add(f'<text x="{x:.2f}" y="{y:.2f}" font-size="{size}" fill="{color}" font-weight="{weight}" text-anchor="{anchor}"{fit}>{escape(str(value))}</text>')
-
-    def mono(x, y, label, color=dim, size=15, anchor="start"):
-        add(f'<text style="font-family:Menlo,Consolas,monospace;letter-spacing:.35px" x="{x}" y="{y}" font-size="{size}" fill="{color}" text-anchor="{anchor}">{escape(str(label))}</text>')
-
-    def heading(x, y, value, size, color):
-        # The fixed titles are outlined in Impact so SVG viewers need no local fonts.
-        add(f'<g aria-label="{escape(value)}" transform="translate({x} {y}) scale({size/100})" fill="{color}"><title>{escape(value)}</title><path d="{TITLES[value]}"/></g>')
+    def text(x, y, value, size=BODY, color=ink, weight=400, anchor="start", limit=None):
+        add(svg_label(x, y, value, size, color, weight, anchor, limit))
 
     def rect(x, y, w, h, fill, r=0, stroke="none"):
         add(f'<rect x="{x}" y="{y:.2f}" width="{w}" height="{h:.2f}" rx="{r}" fill="{fill}" stroke="{stroke}"/>')
@@ -150,29 +138,29 @@ def render(d, dark=False, mobile=False):
 
     def card(x, y, title):
         add(f'<g transform="translate({x} {y})">')
-        rect(1, 1, 508, 294, bg, 13, edge)
-        heading(28, 49, title, 28, ink)
+        rect(1, 1, 508, 252, bg, 13, edge)
+        text(24, 38, title, HEADING, ink, BOLD)
 
     # Profile and year chart share a header, with separate columns on desktop.
     rect(0, 0, width, top, ground, 15, border)
-    icon(5, 31, 25, 25, title_ink)
-    mono(67, 44, "@"+USER, trace, 19)
-    add(f'<path d="M304 46c-14-14-6-21 0-21s14 7 0 21z" fill="none" stroke="{caption}" stroke-width="1.6"/>')
-    dot(304, 33, 2.6, caption)
-    text(320, 43, "Cambridge, UK", 18, caption)
-    heading(30, 111, NAME, 56, title_ink)
-    mono(32, 145, "COMPUTATIONAL GENOMICS", trace, 19)
+    icon(5, 27, 19, 22, title_ink)
+    text(58, 36, "@"+USER, BODY, title_ink)
+    add(f'<path d="M336 38c-13-13-6-19 0-19s13 6 0 19z" fill="none" stroke="{caption}" stroke-width="1.6"/>')
+    dot(336, 26.5, 2.4, caption)
+    text(352, 35, "Cambridge, UK", CAPTION, caption)
+    text(26, 88, NAME, NAME_SIZE, title_ink, BOLD)
+    text(28, 116, "Computational genomics", BODY, trace, BOLD)
     for i, affiliation in enumerate(d["company"].split(" | ", 1)):
-        text(32, 181+26*i, affiliation, 18, caption, limit=445)
-    line(32, 229, 473, grid)
-    for x, val, label in zip([32, 201, 350], d["metrics"], ["Contributions", "Public repos", "On GitHub"]):
-        text(x, 273, val, 32, title_ink, 700, limit=125)
-        text(x, 302, label, 18, caption)
-    add(f'<g transform="translate({32 if mobile else 522} {329 if mobile else 0})">')
-    heading(0, 38 if mobile else 54, "Contributions", 30, title_ink)
-    w = 429 if mobile else 468
-    mono(w+8, 35 if mobile else 51, f'{d["year"]:,} IN THE LAST YEAR', trace, 16, "end")
-    base, h = (194, 124) if mobile else (270, 171)
+        text(28, 146+23*i, affiliation, BODY, caption, limit=452)
+    line(28, 191, 480, grid)
+    for x, val, caption_text in zip([28, 202, 357], d["metrics"], ["Contributions", "Public repos", "On GitHub"]):
+        text(x, 229, val, METRIC, title_ink, BOLD, limit=125)
+        text(x, 253, caption_text, CAPTION, caption)
+    add(f'<g transform="translate({28 if mobile else 535} {268 if mobile else 0})">')
+    text(0, 39, "Contributions", HEADING, title_ink, BOLD)
+    w = 432 if mobile else 459
+    text(w+12, 38, f'{d["year"]:,} in the last year', CAPTION, trace, BOLD, "end")
+    base, h = (175, 111) if mobile else (226, 151)
     for col in range(24):
         for row in range(8):
             dot(47+col*(w-47)/23, base-h*(row+.5)/8, .95, grid)
@@ -200,100 +188,101 @@ def render(d, dark=False, mobile=False):
             month_label = month_abbr[int(month)]+" ’"+year
         else:
             month_label = month_abbr[int(month)]
-        text(xx(x), base+31, month_label, 16, caption, anchor="middle")
+        text(xx(x), base+27, month_label, CAPTION, caption, anchor="middle")
     add('</g>')
 
     # Use full-resolution daily counts for the recent trend, not rounded headline values.
-    strip = 579 if mobile else 334
-    rect(0, strip, width, top-strip, "#0C2185" if not dark else "#0C2071", 14)
-    rect(0, strip, width, 18, "#0C2185" if not dark else "#0C2071")
+    strip = 493 if mobile else 278
+    strip_color = "#0C2071" if dark else "#0C2185"
+    rect(0, strip, width, top-strip, strip_color, 14)
+    rect(0, strip, width, 18, strip_color)
     previous = d["previous"]
     change = f"{(recent/previous-1):+.0%}" if previous else "—"
-    mono(32, strip+30, "LAST 30 DAYS", caption)
-    text(32, strip+72, f"{recent:,}", 32, title_ink, 700)
-    text(135, strip+70, change, 21, trace, 700)
-    text(32, strip+103, "vs prior 30 days", 17, caption)
+    text(28, strip+26, "Last 30 days", CAPTION, caption)
+    text(28, strip+60, f"{recent:,}", METRIC, title_ink, BOLD)
+    text(127, strip+59, change, BODY, trace, BOLD)
+    text(28, strip+85, "vs. prior 30 days", CAPTION, caption)
     for i, n in enumerate(d["recent"]):
-        ht = max(3, 70*n/max(1, max(d["recent"])))
+        ht = max(3, 62*n/max(1, max(d["recent"])))
         color = trace if n and n == max(d["recent"]) else ("#88AEFF" if n else "#495FB9")
-        rect(238+i*8, strip+99-ht, 5.6, ht, color, 1)
+        rect(240+i*8, strip+86-ht, 5.6, ht, color, 1)
     if mobile:
-        line(32, strip+126, 477, grid)
+        line(28, strip+111, 482, grid)
     else:
-        add(f'<path d="M507 {strip+24}v84" stroke="{grid}"/>')
-    mono(32 if mobile else 546, strip+(159 if mobile else 30), "PAST YEAR", caption)
-    y = strip+(201 if mobile else 72)
-    for x, value, label in zip([32,172,342] if mobile else [546,704,866],
-                               [str(d["active"]), str(d["streak"])+" days", str(d["best"])],
-                               ["Active days", "Longest streak", "Peak daily count"]):
-        text(x, y, value, 29, title_ink, 700)
-        text(x, y+30, label, 17, caption)
-    positions = ([(0,top+20+i*316) for i in range(4)] if mobile else
-                 [(0,top+20),(530,top+20),(0,top+336),(530,top+336)])
-    for pos, key, title in zip(positions, ["repos","commits"], ["Languages by Repository","Languages by Commit"]):
+        add(f'<path d="M507 {strip+20}v72" stroke="{grid}"/>')
+    shift = 112 if mobile else 0
+    text(28 if mobile else 535, strip+26+shift, "Past year", CAPTION, caption)
+    for x, value, caption_text in zip([28,170,339] if mobile else [535,697,866],
+                                      [str(d["active"]), str(d["streak"])+" days", str(d["best"])],
+                                      ["Active days", "Longest streak", "Peak daily count"]):
+        text(x, strip+60+shift, value, METRIC, title_ink, BOLD)
+        text(x, strip+85+shift, caption_text, CAPTION, caption)
+    positions = ([(0,top+16+i*270) for i in range(4)] if mobile else
+                 [(0,top+16),(530,top+16),(0,top+286),(530,top+286)])
+    for pos, key, title in zip(positions, ["repos","commits"], ["Languages by repository","Languages by commit"]):
         card(*pos, title)
         data = d[key]
-        mono(480, 46, f"TOP {len(data)}", dim, 15, "end")
+        text(486, 37, f"Top {len(data)}", CAPTION, dim, 400, "end")
         for k in range(60):
             rad = k*tau/60
-            r = 101 if k%5 == 0 else 97
-            add(f'<path d="M{118+94*cos(rad):.1f} {173+94*sin(rad):.1f}L{118+r*cos(rad):.1f} {173+r*sin(rad):.1f}" stroke="{dim if k%5==0 else edge}" stroke-width="1.5"/>')
+            r = 87 if k%5 == 0 else 83
+            add(f'<path d="M{111+80*cos(rad):.1f} {147+80*sin(rad):.1f}L{111+r*cos(rad):.1f} {147+r*sin(rad):.1f}" stroke="{dim if k%5==0 else edge}" stroke-width="1.5"/>')
         start = -tau/4
         for i, (name, share) in enumerate(data):
             color = colors[name]
             gap = min(.021, share*tau*.15)
             a, b = start + gap, start + share*tau - gap
             start += share*tau
-            x, y = 118 + 77*cos(a), 173 + 77*sin(a)
-            u, v = 118 + 77*cos(b), 173 + 77*sin(b)
-            add(f'<path d="M{x:.3f} {y:.3f} A77 77 0 {int(b-a>tau/2)} 1 {u:.3f} {v:.3f}" fill="none" stroke="{color}" stroke-width="25"/>')
-            row = 99+i*39
-            dot(241, row-6, 6, color)
-            text(258, row, name, 18, ink, limit=156)
-            text(482, row, f"{share:.1%}", 18, ink, 600, "end")
+            x, y = 111 + 66*cos(a), 147 + 66*sin(a)
+            u, v = 111 + 66*cos(b), 147 + 66*sin(b)
+            add(f'<path d="M{x:.3f} {y:.3f} A66 66 0 {int(b-a>tau/2)} 1 {u:.3f} {v:.3f}" fill="none" stroke="{color}" stroke-width="20"/>')
+            row = 80+i*36
+            dot(228, row-6, 5, color)
+            text(244, row, name, BODY, ink, limit=165)
+            text(486, row, f"{share:.1%}", BODY, ink, BOLD, "end")
             if i+1 < len(data):
-                line(236, row+14, 482)
+                line(223, row+12, 486)
         leader, share = data[0]
-        text(118, 171, f"{share:.1%}", 27, ink, 700, "middle")
-        text(118, 195, leader.replace("Jupyter Notebook", "Jupyter"), 16, dim, 500, "middle", limit=102)
+        text(111, 146, f"{share:.1%}", HEADING, ink, BOLD, "middle")
+        text(111, 168, leader.replace("Jupyter Notebook", "Jupyter"), CAPTION, dim, 400, "middle", limit=92)
         add('</g>')
 
-    card(*positions[2], "GitHub Stats")
+    card(*positions[2], "GitHub stats")
     for i, (label, value) in enumerate(zip(["Stars", "Commits", "Pull requests", "Issues", "Repositories contributed to"], d["stats"])):
-        y = 96+42*i
-        icon(i, 29, y-17, 20, accent)
-        text(63, y, label, 19)
-        text(480, y, value, 21, ink, 700, "end")
+        y = 80+36*i
+        icon(i, 24, y-16, 19, accent)
+        text(56, y, label)
+        text(486, y, value, BODY, ink, BOLD, "end")
         if i < 4:
-            line(29, y+15, 481)
+            line(24, y+12, 486)
     add('</g>')
 
-    card(*positions[3], "Commits by Hour")
-    mono(482, 46, "UTC+1", dim, 16, "end")
+    card(*positions[3], "Commits by hour")
+    text(486, 37, "UTC+1", CAPTION, dim, 400, "end")
     hours = d["hourly"]
     peak = max(hours)
     ymax = ceiling(peak)
     for i in range(5):
-        y = 241 - 38*i
+        y = 200 - 33*i
         line(63, y, 482)
         text(49, y+5, str(ymax*i//4), 16, dim, 400, "end")
     add('<g class="bars">')
     for i, value in enumerate(hours):
         x = 67 + 17.3*i
-        ht = 152*value/ymax
+        ht = 132*value/ymax
         if value:
-            rect(round(x, 2), 241-ht, 12.5, ht, accent if value == peak else bar, 3)
+            rect(round(x, 2), 200-ht, 12.5, ht, accent if value == peak else bar, 3)
     add('</g>')
     for i in (0, 6, 12, 18, 23):
-        text(73+17.3*i, 270, f"{i:02}", 16, dim, anchor="middle")
+        text(73+17.3*i, 230, f"{i:02}", 16, dim, anchor="middle")
     if peak:
         hour = hours.index(peak)
         if all(abs(hour - tick) >= 2 for tick in (0, 6, 12, 18, 23)):
-            text(73+17.3*hour, 270, f"{hour:02}", 16, accent, 700, "middle")
+            text(73+17.3*hour, 230, f"{hour:02}", 16, accent, 700, "middle")
     add('</g>')
-    heading(3, height-20, "Selected Projects", 30, ink)
+    text(2, height-6, "Selected projects", HEADING, ink, BOLD)
     if not mobile:
-        mono(width-4, height-23, "LAST PUSH  /  UTC", dim, 15, "end")
+        text(width-64, height-7, "Last push (UTC)", CAPTION, dim, 400, "end")
     add('</svg>')
     return "\n".join(out)+"\n"
 
@@ -308,7 +297,7 @@ if __name__ == "__main__":
             ET.fromstring(svg)
             outputs[filename] = svg
             for project in PROJECTS:
-                row = project_row(project, data["projects"][project], TITLES[project], dark, mobile)
+                row = project_row(project, data["projects"][project], dark, mobile)
                 ET.fromstring(row)
                 outputs[filename.replace("dashboard", project)] = row
     for filename, svg in outputs.items():

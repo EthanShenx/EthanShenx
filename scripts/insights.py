@@ -1,14 +1,12 @@
 """Render the commit calendar and estimated language use from public repository history."""
 from datetime import datetime, timezone, timedelta
-from html import escape
+from typography import CSS, HEADING, BODY, CAPTION, BOLD, label as svg_label
 from pathlib import Path
-import json
 import xml.etree.ElementTree as ET
 from history import history, breakdown
 from palettes import palette
 
 ROOT = Path(__file__).resolve().parents[1]
-TITLES = json.loads((ROOT / "scripts/impact-titles.json").read_text())
 
 
 def metrics(days, stats, repos, today):
@@ -36,34 +34,31 @@ def render(d, dark, mobile):
     header, panel, inks = palette(dark)
     bg,edge,ink,dim,rule,accent,bar=panel
     blue,_,white,muted,grid,lime = header
-    card_h = 607 if mobile else 342
-    table_h = [202+35*max(1,len(groups(d[key][2]))) for key in ('total','recent')]
-    h = card_h+40+sum(table_h) if mobile else card_h+20+max(table_h)
+    card_h = 511 if mobile else 283
+    table_h = [169+30*max(1,len(groups(d[key][2]))) for key in ('total','recent')]
+    h = card_h+32+sum(table_h) if mobile else card_h+16+max(table_h)
     values=d['values']
     def duration(n):
         return f"{n} day" if n == 1 else f"{n} days"
     out = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img">
 <title>Public commit activity and language estimates</title>
 <desc>Last 365 days through {d['today']}. Current streak {duration(d['current'])}, longest streak {duration(d['best'])}. Language use estimated from added source lines in {d['repos']} public repositories.</desc>
-<style>text {{font-family:"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}}</style>''']
+<style>{CSS}</style>''']
     add = out.append
 
-    def txt(x,y,s,size=18,c=ink,bold=400,align="start",mono=False):
-        font=' style="font-family:Menlo,monospace"' if mono else ''
-        add(f'<text x="{x}" y="{y}" font-size="{size}" fill="{c}" font-weight="{bold}" text-anchor="{align}"{font}>{escape(str(s))}</text>')
-
-    def title(x,y,s,size=27,c=ink):
-        add(f'<g transform="translate({x} {y}) scale({size/100})" fill="{c}"><title>{s}</title><path d="{TITLES[s]}"/></g>')
+    def txt(x, y, value, size=BODY, color=ink, weight=400, anchor="start"):
+        add(svg_label(x, y, value, size, color, weight, anchor))
 
     def rect(x,y,width,height,c,radius=0,border="none"):
         add(f'<rect x="{x:.3f}" y="{y}" width="{width:.3f}" height="{height}" rx="{radius}" fill="{c}" stroke="{border}"/>')
 
     rect(0,0,w,card_h,blue,14)
-    title(28,46,"Commit Activity",30,white)
-    txt(483,44,"PUBLIC  /  26 WEEKS",16,lime,400,"end",True)
+    txt(26,39,"Commit activity",HEADING,white,BOLD)
+    txt(483,38,"Public · 26 weeks",CAPTION,lime,400,"end")
     # Map each of the last 182 UTC dates to one tile, oldest at the back left.
     sample=values[-182:]
     peak=max(1,max(sample))
+    add('<g transform="translate(0 -4) scale(1 .84)">')
     for pos,n in enumerate(sample):
         week,day=divmod(pos,7)
         x=123+(week-day)*13.7
@@ -79,24 +74,26 @@ def render(d, dark, mobile):
             add(f'<path d="M{x:.1f} {y-elev+6:.2f}l-13 -5v{elev:.2f}l13 5z" fill="{left}"/>')
             add(f'<path d="M{x:.1f} {y-elev+6:.2f}l13 -8v{elev:.2f}l-13 8z" fill="{right}"/>')
         add(f'<path d="M{x:.1f} {y-elev-7:.2f}l13 5 -13 8 -13 -5z" fill="{top}"/>')
+    add('</g>')
     start=(d['today']-timedelta(days=181)).strftime('%d %b %Y')
-    txt(28,310,start,15,muted,400,"start",True)
-    txt(482,310,d['today'].strftime('%d %b %Y'),15,muted,400,"end",True)
-    add(f'<g transform="translate({28 if mobile else 546} {337 if mobile else 33})">')
-    txt(0,14,"PAST 365 DAYS",16,lime,400,"start",True)
-    txt(449,14,f"{sum(values):,} commits",17,white,500,"end")
+    txt(27,261,start,CAPTION,muted)
+    txt(483,261,d['today'].strftime('%d %b %Y'),CAPTION,muted,400,"end")
+    if mobile:
+        rect(27, 282, 456, 1, grid)
+    add(f'<g transform="translate({27 if mobile else 535} {293 if mobile else 23})">')
+    txt(0, 15, "Past 365 days", CAPTION, muted)
+    txt(456, 15, f"{sum(values):,} commits", CAPTION, lime, BOLD, "end")
     for i,(label,first,a,second,b) in enumerate([
-        ("Commit Streaks", "Current",d['current'],"Best", d['best']),
-        ("Commits per Day","Highest",max(values),"Average", f"{sum(values)/len(values):.2f}")]):
-        y=64+i*108
-        title(0,y,label,26,white)
-        for x,name,v in [(0,first,a),(237,second,b)]:
-            txt(x,y+37,name,18,muted)
-            unit=(' day' if v==1 else ' days') if i==0 else ''
-            txt(x+211,y+37,f"{v}{unit}",21,white,700,"end")
+        ("Commit streaks", "Current",d['current'],"Best", d['best']),
+        ("Commits per day","Highest",max(values),"Average", f"{sum(values)/len(values):.2f}")]):
+        y = 51+i*78 if mobile else 64+i*86
+        txt(0, y, label, HEADING, white, BOLD)
+        for x,name,v in [(0,first,a),(245,second,b)]:
+            txt(x, y+29, name, BODY, muted)
+            txt(x+211, y+29, duration(v) if i == 0 else str(v), BODY, white, BOLD, "end")
         if not i:
-            rect(0,y+59,448,1,grid)
-    txt(0,251, f"Non-merge commits in {d['repos']} public repos",16,muted)
+            rect(0, y+45, 456, 1, grid)
+    txt(0, 194 if mobile else 231, f"Non-merge commits in {d['repos']} public repos", CAPTION, muted)
     add('</g>')
     # Keep colours consistent between the overall and recent tables.
     choices = ([inks[0],inks[3],inks[6],inks[2],inks[5],"#BC9BFF","#5EC8A9","#FEB27B","#FF77B0","#A5B496"]
@@ -104,33 +101,33 @@ def render(d, dark, mobile):
     names=list(dict.fromkeys(lang for key in ('total','recent') for lang,_,_ in groups(d[key][2]) if lang!='Other'))
     col=dict(zip(names,choices))
     col['Other']=inks[1]
-    for i,(key,label) in enumerate([('total','Most Used Languages'),('recent','Recently Used Languages')]):
+    for i,(key,label) in enumerate([('total','Most used languages'),('recent','Recently used languages')]):
         commits,files,data=d[key]
         rows=groups(data)
-        origin_y=card_h+20+(table_h[0]+20 if i and mobile else 0)
+        origin_y=card_h+16+(table_h[0]+16 if i and mobile else 0)
         add(f'<g transform="translate({530*i if not mobile else 0} {origin_y})">')
         rect(1,1,508,(table_h[i] if mobile else max(table_h))-2,bg,13,edge)
-        title(23,45,label,26)
-        txt(485,43,"ALL TIME" if i==0 else "30 DAYS",15,dim,400,"end",True)
+        txt(24,38,label,HEADING,ink,BOLD)
+        txt(485,37,"All time" if i==0 else "30 days",CAPTION,dim,400,"end")
         total=sum(size for _,_,size in data)
-        txt(24,80,f"{len(data)} languages  ·  {human(total)} added",19,ink,600)
-        txt(24,108,f"Estimated from {files:,} file edits across {commits:,} commits",16,dim)
+        txt(24,68,f"{len(data)} languages  ·  {human(total)} added",BODY,ink)
+        txt(24,91,f"Estimated from {files:,} file edits across {commits:,} commits",CAPTION,dim)
         x=24
         for name,_,size in rows:
             length=461*size/total
-            rect(x,129,length,12,col[name])
+            rect(x,107,length,10,col[name])
             x+=length
-        for x,name in [(24,'LANGUAGE'),(281,'LINES'),(395,'SIZE'),(485,'SHARE')]:
-            txt(x,174,name,14,dim,400,"start" if x==24 else "end",True)
+        for x,name in [(24,'Language'),(281,'Lines'),(395,'Size'),(485,'Share')]:
+            txt(x,144,name,CAPTION,dim,400,"start" if x==24 else "end")
         for j,(name,n,size) in enumerate(rows):
-            y=205+j*35
-            add(f'<circle cx="30" cy="{y-6}" r="6" fill="{col[name]}"/>')
-            txt(44,y,name,17)
-            txt(281,y,f"{n:,}",17,ink,400,"end")
-            txt(395,y,human(size),17,ink,400,"end")
-            txt(485,y,f"{size/total:.1%}",17,ink,600,"end")
+            y=173+j*30
+            add(f'<circle cx="30" cy="{y-6}" r="5" fill="{col[name]}"/>')
+            txt(44,y,name,BODY)
+            txt(281,y,f"{n:,}",BODY,ink,400,"end")
+            txt(395,y,human(size),BODY,ink,400,"end")
+            txt(485,y,f"{size/total:.1%}",BODY,ink,BOLD,"end")
         if not rows:
-            txt(24,205,"No qualifying additions in this period.",16,dim)
+            txt(24,173,"No qualifying additions in this period.",16,dim)
         add('</g>')
     return '\n'.join(out+['</svg>'])
 

@@ -21,4 +21,4 @@ The [workflow](https://github.com/EthanShenx/EthanShenx/actions/workflows/dashbo
 
 ## Customisation
 
-The colours live in scripts/palettes.py. Edit the project descriptions in scripts/activity.py. If you change a fixed title, change it in both its renderer and scripts/outline_titles.py, then run `python3 scripts/outline_titles.py /path/to/Impact.ttf` with HarfBuzz's hb-view installed. Rerun the dashboard script to apply the outlines. The refresh uses pre-rendered title paths and requires no font installation.
+The colours live in scripts/palettes.py. Edit the project descriptions in scripts/activity.py. All five graphics use the same type scale from scripts/typography.py. The SVGs use Helvetica Neue where available and fall back to Arial, Liberation Sans or the system sans serif. Each heading and label is editable text in its renderer. The refresh requires no local font files.
