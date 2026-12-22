@@ -26,4 +26,11 @@
   <img width="100%" src="./assets/BenchPlot.svg" alt="BenchPlot — Compare methods across multiple metrics in one R figure.">
 </picture></a></p>
 
-[Website ↗](https://ethanshen-bio.org/) &nbsp; · &nbsp; [All repositories ↗](https://github.com/EthanShenx?tab=repositories)
+<p><a href="https://github.com/EthanShenx/EthanShenx/blob/main/scripts/README.md#commit-activity-and-language-estimates"><picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EthanShenx/EthanShenx/main/assets/insights-mobile-dark.svg">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/EthanShenx/EthanShenx/main/assets/insights-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EthanShenx/EthanShenx/main/assets/insights-dark.svg">
+  <img width="100%" src="./assets/insights.svg" alt="Public non-merge commits, current and best streaks, commits per day, and estimated language use overall and in the past 30 days.">
+</picture></a></p>
+
+[Website ↗](https://ethanshen-bio.org/) &nbsp; · &nbsp; [All repositories ↗](https://github.com/EthanShenx?tab=repositories) &nbsp; · &nbsp; [How the stats work](https://github.com/EthanShenx/EthanShenx/blob/main/scripts/README.md)
