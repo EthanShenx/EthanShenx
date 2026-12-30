@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="648" viewBox="0 0 1040 648" role="img">
 <title>Public commit activity and language estimates</title>
-<desc>Last 365 days through 2026-12-29. Current streak 0 days, longest streak 6 days. Language use estimated from added source lines in 24 public repositories.</desc>
+<desc>Last 365 days through 2026-12-30. Current streak 0 days, longest streak 6 days. Language use estimated from added source lines in 24 public repositories.</desc>
 <style>text {
   font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
   font-variant-numeric: tabular-nums;
@@ -9,9 +9,7 @@
 <text x="26" y="39" font-size="23" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">Commit activity</text>
 <text x="483" y="38" font-size="16" fill="#F7FF70" font-weight="400" letter-spacing="0" text-anchor="end">Public · 26 weeks</text>
 <g transform="translate(0 -4) scale(1 .84)">
-<path d="M123.0 114.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M123.0 114.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M123.0 101.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M123.0 108.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M109.3 116.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M95.6 124.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M81.9 132.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
@@ -21,24 +19,24 @@
 <path d="M136.7 113.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M123.0 121.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M109.3 129.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M95.6 137.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M81.9 137.18l-13 -5v20.82l13 5z" fill="#3882F0"/>
-<path d="M81.9 137.18l13 -8v20.82l-13 8z" fill="#5CB4FF"/>
-<path d="M81.9 124.18l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M95.6 129.18l-13 -5v20.82l13 5z" fill="#3882F0"/>
+<path d="M95.6 129.18l13 -8v20.82l-13 8z" fill="#5CB4FF"/>
+<path d="M95.6 116.18l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M81.9 145.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M68.2 153.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M54.5 161.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
+<path d="M54.5 167.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
+<path d="M54.5 167.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
+<path d="M54.5 154.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
 <path d="M150.4 124.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
 <path d="M150.4 124.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
 <path d="M150.4 111.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M136.7 132.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M136.7 132.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M136.7 119.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M123.0 131.00l-13 -5v16.00l13 5z" fill="#3882F0"/>
-<path d="M123.0 131.00l13 -8v16.00l-13 8z" fill="#5CB4FF"/>
-<path d="M123.0 118.00l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M109.3 136.51l-13 -5v18.49l13 5z" fill="#3882F0"/>
-<path d="M109.3 136.51l13 -8v18.49l-13 8z" fill="#5CB4FF"/>
-<path d="M109.3 123.51l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M136.7 123.00l-13 -5v16.00l13 5z" fill="#3882F0"/>
+<path d="M136.7 123.00l13 -8v16.00l-13 8z" fill="#5CB4FF"/>
+<path d="M136.7 110.00l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M123.0 128.51l-13 -5v18.49l13 5z" fill="#3882F0"/>
+<path d="M123.0 128.51l13 -8v18.49l-13 8z" fill="#5CB4FF"/>
+<path d="M123.0 115.51l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M109.3 142.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M95.6 150.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M81.9 158.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M68.2 166.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
@@ -61,13 +59,13 @@
 <path d="M164.1 149.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M150.4 157.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M136.7 165.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M123.0 173.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M109.3 183.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
-<path d="M109.3 183.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
-<path d="M109.3 170.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M205.2 137.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
-<path d="M205.2 137.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
-<path d="M205.2 124.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M123.0 175.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
+<path d="M123.0 175.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
+<path d="M123.0 162.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M109.3 180.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
+<path d="M109.3 180.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
+<path d="M109.3 167.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M205.2 138.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M191.5 146.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M177.8 154.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M164.1 162.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
@@ -148,102 +146,102 @@
 <path d="M342.2 201.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M328.5 209.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M314.8 217.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M301.1 225.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M287.4 239.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M287.4 239.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M287.4 226.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M301.1 231.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
+<path d="M301.1 231.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
+<path d="M301.1 218.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M287.4 233.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M273.7 241.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M369.6 198.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M355.9 206.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M342.2 213.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
-<path d="M342.2 213.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
-<path d="M342.2 200.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M355.9 205.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
+<path d="M355.9 205.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
+<path d="M355.9 192.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M342.2 214.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M328.5 222.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M314.8 230.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M301.1 240.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
-<path d="M301.1 240.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
-<path d="M301.1 227.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M314.8 232.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
+<path d="M314.8 232.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
+<path d="M314.8 219.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M301.1 238.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M287.4 246.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M383.3 203.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M369.6 211.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M355.9 195.89l-13 -5v36.11l13 5z" fill="#7398ED"/>
-<path d="M355.9 195.89l13 -8v36.11l-13 8z" fill="#AECFFF"/>
-<path d="M355.9 182.89l13 5 -13 8 -13 -5z" fill="#FFFFFF"/>
-<path d="M342.2 226.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
-<path d="M342.2 226.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
-<path d="M342.2 213.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M328.5 235.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M314.8 249.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M314.8 249.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M314.8 236.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M301.1 248.00l-13 -5v16.00l13 5z" fill="#3882F0"/>
-<path d="M301.1 248.00l13 -8v16.00l-13 8z" fill="#5CB4FF"/>
-<path d="M301.1 235.00l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M369.6 187.89l-13 -5v36.11l13 5z" fill="#7398ED"/>
+<path d="M369.6 187.89l13 -8v36.11l-13 8z" fill="#AECFFF"/>
+<path d="M369.6 174.89l13 5 -13 8 -13 -5z" fill="#FFFFFF"/>
+<path d="M355.9 218.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
+<path d="M355.9 218.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
+<path d="M355.9 205.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M342.2 227.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
+<path d="M328.5 241.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
+<path d="M328.5 241.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
+<path d="M328.5 228.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M314.8 240.00l-13 -5v16.00l13 5z" fill="#3882F0"/>
+<path d="M314.8 240.00l13 -8v16.00l-13 8z" fill="#5CB4FF"/>
+<path d="M314.8 227.00l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M301.1 251.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M397.0 208.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M383.3 216.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M369.6 224.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M355.9 232.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M342.2 240.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M328.5 250.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
-<path d="M328.5 250.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
-<path d="M328.5 237.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M342.2 242.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
+<path d="M342.2 242.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
+<path d="M342.2 229.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M328.5 254.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
+<path d="M328.5 254.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
+<path d="M328.5 241.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
 <path d="M314.8 262.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
 <path d="M314.8 262.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
 <path d="M314.8 249.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M410.7 219.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M410.7 219.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M410.7 206.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M410.7 213.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M397.0 221.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M383.3 229.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M369.6 237.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M355.9 245.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M342.2 253.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M328.5 261.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M424.4 218.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M410.7 208.13l-13 -5v30.87l13 5z" fill="#3882F0"/>
-<path d="M410.7 208.13l13 -8v30.87l-13 8z" fill="#5CB4FF"/>
-<path d="M410.7 195.13l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M397.0 240.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M397.0 240.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M397.0 227.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M383.3 239.00l-13 -5v16.00l13 5z" fill="#3882F0"/>
-<path d="M383.3 239.00l13 -8v16.00l-13 8z" fill="#5CB4FF"/>
-<path d="M383.3 226.00l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M369.6 250.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M355.9 264.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M355.9 264.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M355.9 251.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M342.2 225.00l-13 -5v54.00l13 5z" fill="#B0C23F"/>
-<path d="M342.2 225.00l13 -8v54.00l-13 8z" fill="#DEEB52"/>
-<path d="M342.2 212.00l13 5 -13 8 -13 -5z" fill="#F7FF70"/>
-<path d="M438.1 203.33l-13 -5v32.67l13 5z" fill="#7398ED"/>
-<path d="M438.1 203.33l13 -8v32.67l-13 8z" fill="#AECFFF"/>
-<path d="M438.1 190.33l13 5 -13 8 -13 -5z" fill="#FFFFFF"/>
-<path d="M424.4 220.99l-13 -5v23.01l13 5z" fill="#3882F0"/>
-<path d="M424.4 220.99l13 -8v23.01l-13 8z" fill="#5CB4FF"/>
-<path d="M424.4 207.99l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M410.7 241.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
-<path d="M410.7 241.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
-<path d="M410.7 228.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M397.0 246.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
-<path d="M397.0 246.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
-<path d="M397.0 233.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M383.3 255.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M369.6 265.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
-<path d="M369.6 265.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
-<path d="M369.6 252.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M424.4 200.13l-13 -5v30.87l13 5z" fill="#3882F0"/>
+<path d="M424.4 200.13l13 -8v30.87l-13 8z" fill="#5CB4FF"/>
+<path d="M424.4 187.13l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M410.7 232.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
+<path d="M410.7 232.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
+<path d="M410.7 219.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M397.0 231.00l-13 -5v16.00l13 5z" fill="#3882F0"/>
+<path d="M397.0 231.00l13 -8v16.00l-13 8z" fill="#5CB4FF"/>
+<path d="M397.0 218.00l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M383.3 242.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
+<path d="M369.6 256.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
+<path d="M369.6 256.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
+<path d="M369.6 243.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M355.9 217.00l-13 -5v54.00l13 5z" fill="#B0C23F"/>
+<path d="M355.9 217.00l13 -8v54.00l-13 8z" fill="#DEEB52"/>
+<path d="M355.9 204.00l13 5 -13 8 -13 -5z" fill="#F7FF70"/>
+<path d="M342.2 246.33l-13 -5v32.67l13 5z" fill="#7398ED"/>
+<path d="M342.2 246.33l13 -8v32.67l-13 8z" fill="#AECFFF"/>
+<path d="M342.2 233.33l13 5 -13 8 -13 -5z" fill="#FFFFFF"/>
+<path d="M438.1 212.99l-13 -5v23.01l13 5z" fill="#3882F0"/>
+<path d="M438.1 212.99l13 -8v23.01l-13 8z" fill="#5CB4FF"/>
+<path d="M438.1 199.99l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M424.4 233.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
+<path d="M424.4 233.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
+<path d="M424.4 220.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M410.7 238.73l-13 -5v13.27l13 5z" fill="#3882F0"/>
+<path d="M410.7 238.73l13 -8v13.27l-13 8z" fill="#5CB4FF"/>
+<path d="M410.7 225.73l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M397.0 247.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
+<path d="M383.3 257.81l-13 -5v10.19l13 5z" fill="#3882F0"/>
+<path d="M383.3 257.81l13 -8v10.19l-13 8z" fill="#5CB4FF"/>
+<path d="M383.3 244.81l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M369.6 263.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M355.9 271.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M451.8 228.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M438.1 236.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M424.4 244.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M410.7 252.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M397.0 266.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
-<path d="M397.0 266.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
-<path d="M397.0 253.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
-<path d="M383.3 268.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
-<path d="M369.6 268.18l-13 -5v20.82l13 5z" fill="#3882F0"/>
-<path d="M369.6 268.18l13 -8v20.82l-13 8z" fill="#5CB4FF"/>
-<path d="M369.6 255.18l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M410.7 258.50l-13 -5v6.50l13 5z" fill="#3882F0"/>
+<path d="M410.7 258.50l13 -8v6.50l-13 8z" fill="#5CB4FF"/>
+<path d="M410.7 245.50l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M397.0 260.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
+<path d="M383.3 260.18l-13 -5v20.82l13 5z" fill="#3882F0"/>
+<path d="M383.3 260.18l13 -8v20.82l-13 8z" fill="#5CB4FF"/>
+<path d="M383.3 247.18l13 5 -13 8 -13 -5z" fill="#9DDFFF"/>
+<path d="M369.6 276.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M465.5 233.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M451.8 241.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M438.1 249.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
@@ -252,8 +250,8 @@
 <path d="M397.0 273.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 <path d="M383.3 281.00l13 5 -13 8 -13 -5z" fill="#2949B5"/>
 </g>
-<text x="27" y="261" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">01 Jul 2026</text>
-<text x="483" y="261" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="end">29 Dec 2026</text>
+<text x="27" y="261" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">02 Jul 2026</text>
+<text x="483" y="261" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="end">30 Dec 2026</text>
 <g transform="translate(535 23)">
 <text x="0" y="15" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">Past 365 days</text>
 <text x="456" y="15" font-size="16" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="end">173 commits</text>
