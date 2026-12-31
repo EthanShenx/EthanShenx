@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="510" height="1798" viewBox="0 0 510 1798" role="img" aria-labelledby="title desc">
 <title id="title">Yuchen Shen (@EthanShenx) · GitHub statistics</title>
-<desc id="desc">Calendar through 2026-12-30. 1,541 contributions in the past year, 387 in the last 30 days. 169 active days and a longest streak of 18 days. Language shares among the top five, account statistics and commits per hour in UTC+1. Data from GitHub Profile Summary Cards.</desc>
+<desc id="desc">Calendar through 2026-12-31. 1,541 contributions in the past year, 385 in the last 30 days. 169 active days and a longest streak of 18 days. Language shares among the top five, account statistics and commits per hour in UTC+1. Data from GitHub Profile Summary Cards.</desc>
 <style>text {
   font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
   font-variant-numeric: tabular-nums;
@@ -274,34 +274,34 @@
 <rect x="0" y="493.00" width="510" height="225.00" rx="14" fill="#0C2185" stroke="none"/>
 <rect x="0" y="493.00" width="510" height="18.00" rx="0" fill="#0C2185" stroke="none"/>
 <text x="28" y="519" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">Last 30 days</text>
-<text x="28" y="553" font-size="26" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">387</text>
-<text x="127" y="552" font-size="18" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="start">+109%</text>
+<text x="28" y="553" font-size="26" fill="#FFFFFF" font-weight="700" letter-spacing="-0.55" text-anchor="start">385</text>
+<text x="127" y="552" font-size="18" fill="#F7FF70" font-weight="700" letter-spacing="0" text-anchor="start">+106%</text>
 <text x="28" y="578" font-size="16" fill="#E1E8FF" font-weight="400" letter-spacing="0" text-anchor="start">vs. prior 30 days</text>
 <rect x="240" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="248" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="256" y="546.48" width="5.6" height="32.52" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="264" y="556.64" width="5.6" height="22.36" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="272" y="542.41" width="5.6" height="36.59" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="280" y="568.84" width="5.6" height="10.16" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="288" y="530.21" width="5.6" height="48.79" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="296" y="517.00" width="5.6" height="62.00" rx="1" fill="#F7FF70" stroke="none"/>
+<rect x="248" y="546.48" width="5.6" height="32.52" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="256" y="556.64" width="5.6" height="22.36" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="264" y="542.41" width="5.6" height="36.59" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="272" y="568.84" width="5.6" height="10.16" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="280" y="530.21" width="5.6" height="48.79" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="288" y="517.00" width="5.6" height="62.00" rx="1" fill="#F7FF70" stroke="none"/>
+<rect x="296" y="560.70" width="5.6" height="18.30" rx="1" fill="#88AEFF" stroke="none"/>
 <rect x="304" y="560.70" width="5.6" height="18.30" rx="1" fill="#88AEFF" stroke="none"/>
 <rect x="312" y="560.70" width="5.6" height="18.30" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="320" y="560.70" width="5.6" height="18.30" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="328" y="550.54" width="5.6" height="28.46" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="336" y="560.70" width="5.6" height="18.30" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="344" y="574.93" width="5.6" height="4.07" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="352" y="575.95" width="5.6" height="3.05" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="360" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
-<rect x="368" y="555.62" width="5.6" height="23.38" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="320" y="550.54" width="5.6" height="28.46" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="328" y="560.70" width="5.6" height="18.30" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="336" y="574.93" width="5.6" height="4.07" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="344" y="575.95" width="5.6" height="3.05" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="352" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
+<rect x="360" y="555.62" width="5.6" height="23.38" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="368" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
 <rect x="376" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
-<rect x="384" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
+<rect x="384" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
 <rect x="392" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="400" y="576.00" width="5.6" height="3.00" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="408" y="555.62" width="5.6" height="23.38" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="416" y="567.82" width="5.6" height="11.18" rx="1" fill="#88AEFF" stroke="none"/>
-<rect x="424" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
-<rect x="432" y="571.89" width="5.6" height="7.11" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="400" y="555.62" width="5.6" height="23.38" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="408" y="567.82" width="5.6" height="11.18" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="416" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
+<rect x="424" y="571.89" width="5.6" height="7.11" rx="1" fill="#88AEFF" stroke="none"/>
+<rect x="432" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
 <rect x="440" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
 <rect x="448" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
 <rect x="456" y="576.00" width="5.6" height="3.00" rx="1" fill="#495FB9" stroke="none"/>
